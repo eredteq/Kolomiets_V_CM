@@ -1,0 +1,45 @@
+m255
+K3
+13
+cModel Technology
+Z0 dD:\altera
+vEx2_XOR
+!i10b 1
+Z1 !s100 j>1<n6IS0g55[knUC2S3H0
+Z2 InEA9_df1amUIbjco]e^_<0
+Z3 V>c0=ZgQ9Ehc>i4XHmQHUi3
+Z4 dE:\Git_Shit\Kolomiets_V_CM\lab4
+Z5 w1774729940
+Z6 8E:/Git_Shit/Kolomiets_V_CM/lab4/Ex2_Kolomiets_IO42_XOR.v
+Z7 FE:/Git_Shit/Kolomiets_V_CM/lab4/Ex2_Kolomiets_IO42_XOR.v
+L0 1
+Z8 OV;L;10.1d;51
+r1
+!s85 0
+31
+!s108 1775584263.177000
+!s107 E:/Git_Shit/Kolomiets_V_CM/lab4/Ex2_Kolomiets_IO42_XOR.v|
+Z9 !s90 -reportprogress|300|-work|work|E:/Git_Shit/Kolomiets_V_CM/lab4/Ex2_Kolomiets_IO42_XOR.v|
+!s101 -O0
+Z10 o-work work -O0
+Z11 n@ex2_@x@o@r
+vLab4_Kolomiets_IO42
+Z12 !s100 OClHS=_UbH_JN_HOhm=1F0
+Z13 ISlQ25BSVF]Hi<m;QCdlNd3
+Z14 VA2UbY[42nBE=Z;jYEJYXc1
+R4
+Z15 w1774730715
+Z16 8E:/Git_Shit/Kolomiets_V_CM/lab4/Lab4_Kolomiets_Vlad_IO42.v
+Z17 FE:/Git_Shit/Kolomiets_V_CM/lab4/Lab4_Kolomiets_Vlad_IO42.v
+L0 1
+R8
+r1
+31
+Z18 !s90 -reportprogress|300|-work|work|E:/Git_Shit/Kolomiets_V_CM/lab4/Lab4_Kolomiets_Vlad_IO42.v|
+R10
+Z19 n@lab4_@kolomiets_@i@o42
+!i10b 1
+!s85 0
+Z20 !s108 1775584014.980000
+Z21 !s107 E:/Git_Shit/Kolomiets_V_CM/lab4/Lab4_Kolomiets_Vlad_IO42.v|
+!s101 -O0

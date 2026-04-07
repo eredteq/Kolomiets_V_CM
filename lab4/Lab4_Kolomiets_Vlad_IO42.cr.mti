@@ -1,0 +1,15 @@
+E:/Git_Shit/Kolomiets_V_CM/lab4/Lab4_Kolomiets_Vlad_IO42.v {1 {vlog -work work E:/Git_Shit/Kolomiets_V_CM/lab4/Lab4_Kolomiets_Vlad_IO42.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module Lab4_Kolomiets_IO42
+
+Top level modules:
+	Lab4_Kolomiets_IO42
+
+} {} {}} E:/Git_Shit/Kolomiets_V_CM/lab4/Ex2_Kolomiets_IO42_XOR.v {1 {vlog -work work E:/Git_Shit/Kolomiets_V_CM/lab4/Ex2_Kolomiets_IO42_XOR.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module Ex2_XOR
+
+Top level modules:
+	Ex2_XOR
+
+} {} {}}
