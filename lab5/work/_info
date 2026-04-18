@@ -1,0 +1,43 @@
+m255
+K3
+13
+cModel Technology
+Z0 dE:\Git_Shit\Kolomiets_V_CM\lab4
+vdecoder16
+Z1 !s100 <XoZ2=:g0od3]fN:MXCVR1
+Z2 I]=@=_6a0;n:c5P3Z[5C8L1
+Z3 Vl=XD:6@BEFNacABioVDoX1
+Z4 dE:\Git_Shit\Kolomiets_V_CM\lab5
+Z5 w1776519776
+Z6 8E:/Git_Shit/Kolomiets_V_CM/lab5/decoder16.v
+Z7 FE:/Git_Shit/Kolomiets_V_CM/lab5/decoder16.v
+L0 2
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -reportprogress|300|-work|work|E:/Git_Shit/Kolomiets_V_CM/lab5/decoder16.v|
+Z10 o-work work -O0
+!i10b 1
+!s85 0
+Z11 !s108 1776520180.371000
+Z12 !s107 E:/Git_Shit/Kolomiets_V_CM/lab5/decoder16.v|
+!s101 -O0
+vtb_decoder16
+!i10b 1
+!s100 O17S?R2lg@ZJjUkJzEI[93
+Ikh8UZ617F_jAG8L:kgk=52
+Z13 V9IL:GofU;>;<b793^G_]R0
+R4
+w1776520137
+Z14 8E:/Git_Shit/Kolomiets_V_CM/lab5/tb_decoder16.v
+Z15 FE:/Git_Shit/Kolomiets_V_CM/lab5/tb_decoder16.v
+L0 4
+R8
+r1
+!s85 0
+31
+!s108 1776520180.826000
+!s107 E:/Git_Shit/Kolomiets_V_CM/lab5/tb_decoder16.v|
+Z16 !s90 -reportprogress|300|-work|work|E:/Git_Shit/Kolomiets_V_CM/lab5/tb_decoder16.v|
+!s101 -O0
+R10
