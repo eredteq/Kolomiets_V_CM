@@ -1,0 +1,32 @@
+module tb_Control_Dev;
+    reg clk;
+    reg reset;
+    reg x;
+    wire [2:0] MI;
+
+    Control_Dev_Kolomiiets uut (
+        .clk_in(clk),
+        .rst_in(reset),
+        .x(x),
+        .MI(MI)
+    );
+
+    initial begin
+        clk = 0;
+        forever #5 clk = ~clk; // ?????? 10??
+    end
+
+    initial begin
+        reset = 1; x = 0;
+        #15 reset = 0;
+        
+        // ???????? ?????? ?? ??????
+        #10 x = 0; // a1 -> a2 -> a1
+        #20 x = 1; // a1 -> a3
+        #10 x = 1; // a3 -> a2
+        #10 x = 0; // a2 -> a1
+        #10 x = 0; // a1 -> a2
+        
+        #50 $stop;
+    end
+endmodule
