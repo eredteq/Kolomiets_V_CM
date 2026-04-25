@@ -4,7 +4,7 @@ module tb_Control_Dev;
     reg x;
     wire [2:0] MI;
 
-    // Instantiatsiia modulia
+    // Instantsiia modulia
     Control_Dev_Kolomiiets uut (
         .clk(clk),
         .reset(reset),
@@ -18,18 +18,29 @@ module tb_Control_Dev;
         forever #5 clk = ~clk;
     end
 
+    // Monitorynh syhnaliv u konsoli
+    initial begin
+        $display("Time\t Reset\t x\t MI (State)");
+        $display("-----------------------------------");
+        // Monitor vidstezhuie zminy syhnaliv avtomatychno
+        $monitor("%0t\t %b\t %b\t %b", $time, reset, x, MI);
+    end
+
     // Stsenarii testuvannia
     initial begin
-        // Pochatkove skydannia
+        // Pochatkove skydannia (Reset)
         reset = 1; x = 0;
         #15 reset = 0;
+        $display("\n--- Reset zniato. Tsykl a1 -> a2 -> a3 pry x=0 ---");
         
-        // Perevirka tsiklu a1 -> a2 -> a3 -> a1 pry x=0
-        #30 x = 0; 
+        // Perevirka tsyklu pry x=0
+        #30; 
         
-        // Perevirka perekhodu a3 -> a2 pry x=1
-        #30 x = 1; 
+        $display("\n--- Zmina x=1 dlia perekhodu a3 -> a2 ---");
+        x = 1; 
         
-        #50 $stop; // Zavershennia symuliatsii
+        #50;
+        $display("\nTestuvannia zaversheno.");
+        $stop; 
     end
 endmodule

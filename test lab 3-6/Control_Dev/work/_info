@@ -4,42 +4,42 @@ K3
 cModel Technology
 Z0 dE:\Git_Shit\Kolomiets_V_CM\lab5
 vControl_Dev_Kolomiiets
-Z1 ISo;8bBnTzKl=EJZQ^B:0g3
-Z2 VFdDDlkE4IAAZdOHY8Lbo43
-Z3 dE:\Git_Shit\Kolomiets_V_CM\test lab 3-6\Control_Dev
-Z4 w1776879450
-Z5 8E:/Git_Shit/Kolomiets_V_CM/test lab 3-6/Control_Dev/Control_Dev_Kolomiets.v
-Z6 FE:/Git_Shit/Kolomiets_V_CM/test lab 3-6/Control_Dev/Control_Dev_Kolomiets.v
+Z1 !s100 L<D]SaKPJk3=SznXd5=6I2
+Z2 InO@S`FHK:OF[6=]H_T4n^1
+Z3 VFdDDlkE4IAAZdOHY8Lbo43
+Z4 dE:\Git_Shit\Kolomiets_V_CM\test lab 3-6\Control_Dev
+Z5 w1777124651
+Z6 8E:\Git_Shit\Kolomiets_V_CM\test lab 3-6\Control_Dev\Control_Dev_Kolomiets.v
+Z7 FE:\Git_Shit\Kolomiets_V_CM\test lab 3-6\Control_Dev\Control_Dev_Kolomiets.v
 L0 3
-Z7 OV;L;10.1d;51
+Z8 OV;L;10.1d;51
 r1
 31
-Z8 !s90 -reportprogress|300|-work|work|E:/Git_Shit/Kolomiets_V_CM/test lab 3-6/Control_Dev/Control_Dev_Kolomiets.v|
-Z9 o-work work -O0
-Z10 n@control_@dev_@kolomiiets
+Z9 !s90 -reportprogress|300|-work|work|E:\Git_Shit\Kolomiets_V_CM\test lab 3-6\Control_Dev\Control_Dev_Kolomiets.v|
+Z10 o-work work -O0
+Z11 n@control_@dev_@kolomiiets
+Z12 !s108 1777124780.109000
+Z13 !s107 E:\Git_Shit\Kolomiets_V_CM\test lab 3-6\Control_Dev\Control_Dev_Kolomiets.v|
 !i10b 1
-Z11 !s100 P:X[BYV`FP:]=<iO<Sl`72
 !s85 0
-Z12 !s108 1776879595.525000
-Z13 !s107 E:/Git_Shit/Kolomiets_V_CM/test lab 3-6/Control_Dev/Control_Dev_Kolomiets.v|
 !s101 -O0
 vtb_Control_Dev
 !i10b 1
-!s100 Xf>_mgnC__h>^>63fL`b>3
-IGNMG;^D`H<jzlUi=6a`G]3
+!s100 jTObji<>aACTJPHY?Kd]M0
+I4f_DJE^N[QEeM[lRD<^D`1
 Z14 V8G>DDo;7KiKT>;1;5e12U0
-R3
-w1776879464
-Z15 8E:/Git_Shit/Kolomiets_V_CM/test lab 3-6/Control_Dev/testbench.v
-Z16 FE:/Git_Shit/Kolomiets_V_CM/test lab 3-6/Control_Dev/testbench.v
+R4
+w1777124774
+8E:\Git_Shit\Kolomiets_V_CM\test lab 3-6\Control_Dev\testbench.v
+FE:\Git_Shit\Kolomiets_V_CM\test lab 3-6\Control_Dev\testbench.v
 L0 1
-R7
+R8
 r1
 !s85 0
 31
-!s108 1776879595.988000
-!s107 E:/Git_Shit/Kolomiets_V_CM/test lab 3-6/Control_Dev/testbench.v|
-Z17 !s90 -reportprogress|300|-work|work|E:/Git_Shit/Kolomiets_V_CM/test lab 3-6/Control_Dev/testbench.v|
+!s108 1777125027.397000
+!s107 E:\Git_Shit\Kolomiets_V_CM\test lab 3-6\Control_Dev\testbench.v|
+!s90 -reportprogress|300|-work|work|E:\Git_Shit\Kolomiets_V_CM\test lab 3-6\Control_Dev\testbench.v|
 !s101 -O0
-R9
-Z18 ntb_@control_@dev
+R10
+Z15 ntb_@control_@dev

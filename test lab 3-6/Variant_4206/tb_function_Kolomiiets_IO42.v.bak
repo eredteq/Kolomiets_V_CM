@@ -6,7 +6,7 @@ module tb_lab_alu;
     wire S, Z, V, C;
 
     // Initsializatsiia modulia
-    lab_alu uut (
+    function_Kolomiiets_IO42 uut (
         .student_id(student_id), 
         .F(F), 
         .S(S), 

@@ -1,4 +1,4 @@
-module lab_alu(
+module function_Kolomiets_IO42 (
     input [15:0] student_id, // Nomer kvytka (4206)
     output [7:0] F,          // Rezultat funktsii
     output reg S,            // Sign flag (znak)
