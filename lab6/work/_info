@@ -1,0 +1,121 @@
+m255
+K3
+13
+cModel Technology
+Z0 dE:\Git_Shit\Kolomiets_V_CM\lab6\Part 1
+vAdder6bit
+Z1 !s100 =DLCSMdhQE]JX:^EPjo[43
+Z2 I^FATKRB5ZLcjOQ7f_H0DI3
+Z3 VjCCE?cWGiSC_;8V7g2Gl?3
+Z4 dE:\Git_Shit\Kolomiets_V_CM\lab6
+Z5 w1777480757
+Z6 8E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_6bit_sum.v
+Z7 FE:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_6bit_sum.v
+L0 2
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -reportprogress|300|-work|work|E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_6bit_sum.v|
+Z10 o-work work -O0
+Z11 n@adder6bit
+!i10b 1
+!s85 0
+Z12 !s108 1777804476.572000
+Z13 !s107 E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_6bit_sum.v|
+!s101 -O0
+vbitsum
+Z14 !s100 jbo2b7HTT899TQ;jXnjYa0
+Z15 I5;J9EheSRm^46Ym@aie=m2
+Z16 Vi9NGmz9LhHK1Bn8hXVK7o2
+R4
+Z17 w1777479783
+Z18 8E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_sum.v
+Z19 FE:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_sum.v
+L0 17
+R8
+r1
+31
+Z20 !s108 1777804476.196000
+Z21 !s107 E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_sum.v|
+Z22 !s90 -reportprogress|300|-work|work|E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_sum.v|
+R10
+!i10b 1
+!s85 0
+!s101 -O0
+vmy_sum
+Z23 !s100 mMldC<=gmX;]gb?P]Cd5H1
+Z24 IH_WFFez;NdciA8FzgPC@d1
+Z25 V>AYa<]z<eWj:6=M96`WNj3
+R4
+R17
+R18
+R19
+L0 1
+R8
+r1
+31
+R20
+R21
+R22
+R10
+!i10b 1
+!s85 0
+!s101 -O0
+vref_sum
+Z26 !s100 W4kRTd5Y:KIka<?<F<5UM3
+Z27 IBb4nFB]5^[GQZLWV<n96D0
+Z28 V2OO;EahzC8PXB3K:FbSOT0
+R4
+Z29 w1777479804
+Z30 8E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_refsum.v
+Z31 FE:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_refsum.v
+L0 1
+R8
+r1
+31
+Z32 !s90 -reportprogress|300|-work|work|E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_refsum.v|
+R10
+Z33 !s108 1777804475.911000
+Z34 !s107 E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_refsum.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vtb_Adder6bit
+!i10b 1
+Z35 !s100 QNS1nF>7bALnBK877hDAW0
+Z36 IP1zAea<=0Z06KK>_[<X>Z1
+Z37 Vef_c`f^095cJO5C>LmYcV1
+R4
+Z38 w1777481208
+Z39 8E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_6bit_tb.v
+Z40 FE:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_6bit_tb.v
+L0 2
+R8
+r1
+!s85 0
+31
+!s108 1777804476.832000
+!s107 E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_6bit_tb.v|
+Z41 !s90 -reportprogress|300|-work|work|E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_6bit_tb.v|
+!s101 -O0
+R10
+Z42 ntb_@adder6bit
+vtest_sum
+Z43 !s100 A?P3[W:T_8MmYICa:zmNP1
+Z44 Id<JP4RNG2`m2oF`SzkKZa2
+Z45 V?[S@XOc7;P58OizZje^Po0
+R4
+Z46 w1777479859
+Z47 8E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_tb.v
+Z48 FE:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_tb.v
+L0 1
+R8
+r1
+31
+Z49 !s90 -reportprogress|300|-work|work|E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_tb.v|
+R10
+Z50 !s108 1777804476.459000
+Z51 !s107 E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_tb.v|
+!i10b 1
+!s85 0
+!s101 -O0
