@@ -1,10 +1,24 @@
-E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_sum.v {1 {vlog -work work E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_sum.v
+E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_7bit_tb.v {1 {vlog -work work E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_7bit_tb.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module tb_Adder7bit
+
+Top level modules:
+	tb_Adder7bit
+
+} {} {}} E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_sum.v {1 {vlog -work work E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_sum.v
 Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
 -- Compiling module my_sum
 -- Compiling module bitsum
 
 Top level modules:
 	my_sum
+
+} {} {}} E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_7bit_sum.v {1 {vlog -work work E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_7bit_sum.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module Adder7bit
+
+Top level modules:
+	Adder7bit
 
 } {} {}} E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_tb.v {1 {vlog -work work E:/Git_Shit/Kolomiets_V_CM/lab6/Kolomiiets_tb.v
 Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
